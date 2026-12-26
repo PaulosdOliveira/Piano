@@ -1,7 +1,7 @@
 /**/
 const teclas = document.getElementsByTagName("div");
 
-const params = new  URLSearchParams(window.location.search);
+const params = new URLSearchParams(window.location.search);
 const musica = params.get("musica");
 
 // EXIBINDO O A NOTA DA TECLA COMO CONTEÚDO DELA    
@@ -28,7 +28,7 @@ async function carregarNota(nome, caminho) {
 
 async function carregarMusica() {
 
-    const data = await fetch(`/musicas/${musica}.json`)
+    const data = await fetch(`musicas/my_soul_your_beats.json`)
         .then(result => result.json())
         .then(lista => {
             lista.forEach(element => {
