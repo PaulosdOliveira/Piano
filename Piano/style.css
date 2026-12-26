@@ -1,0 +1,36 @@
+#teclas {
+    height: 300px;
+    display: flex;
+    gap: .2px;
+    align-items: end;
+    justify-content: center;
+}
+
+.meio-tom {
+    display: flex;
+    flex-direction: row-reverse;
+}
+
+.tecla-branca {
+    border: 1px solid rgba(0, 0, 0, 0.650);
+    width: 25px;
+    height: 100px;
+    display: flex;
+    flex-direction: column;
+    justify-content: end;
+    font-size: .6em;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.tecla-preta {
+    background-color: black;
+    position: absolute;
+    transform: translate(8px, 0);
+    border: 1px solid rgba(0, 0, 0, 0.650);
+    width: 15px;
+    height: 65px;
+    color: white;
+    font-size: .5em;
+    font-family: 'Times New Roman', Times, serif;
+
+}
