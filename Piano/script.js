@@ -12,6 +12,8 @@ for (let i = 0; i < teclas.length; i++) {
     }
 }
 
+document.getElementById("title").value = musica.replace("_", " ");
+
 let audioContext;
 
 const notas = new Map();
