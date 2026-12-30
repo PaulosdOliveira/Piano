@@ -4,6 +4,7 @@
     gap: .2px;
     align-items: end;
     justify-content: center;
+    margin-bottom: 80px;
 }
 
 .meio-tom {
@@ -33,4 +34,13 @@
     font-size: .5em;
     font-family: 'Times New Roman', Times, serif;
 
+}
+
+.tocando{
+    background-color: gray;
+}
+
+#guia{
+    display: flex;
+    gap: 50px;
 }

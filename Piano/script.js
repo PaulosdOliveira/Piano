@@ -1,10 +1,11 @@
 /**/
-const teclas = document.getElementsByTagName("div");
+
 
 const params = new URLSearchParams(window.location.search);
 const musica = params.get("musica");
 
 // EXIBINDO O A NOTA DA TECLA COMO CONTEÚDO DELA    
+const teclas = document.getElementsByTagName("div");
 for (let i = 0; i < teclas.length; i++) {
     const tecla = teclas.item(i);
     if (tecla instanceof HTMLDivElement) {
@@ -28,14 +29,23 @@ async function carregarNota(nome, caminho) {
 }
 
 async function carregarMusica() {
-
-    const data = await fetch(`musicas/my_soul_your_beats.json`)
+    const url = `musicas/${musica}.json`;
+    await fetch(url)
         .then(result => result.json())
         .then(lista => {
             lista.forEach(element => {
+                console.log(element)
                 carregarNota(element.nome, element.url);
+                document.getElementById(element.id).id = element.nome;
+                exibirGuia(element);
             });
         });
+}
+
+function exibirGuia(element) {
+    const span = document.createElement("span");
+    span.textContent = `${element.id}: ${element.nome.toUpperCase()}`;
+    document.getElementById("guia").append(span);
 }
 
 
@@ -80,10 +90,14 @@ document.addEventListener("keydown", async (evt) => {
     }
     const key = evt.key;
     tocarNota(key);
+    const tecla = document.getElementById(key);
+    if (tecla) tecla.classList.add("tocando");
 });
 
 
 document.addEventListener("keyup", (evt) => {
     const key = evt.key;
     pararNota(key);
+    const tecla = document.getElementById(key);
+    if (tecla) tecla.classList.remove("tocando");
 });

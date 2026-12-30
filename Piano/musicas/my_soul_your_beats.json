@@ -1,42 +1,52 @@
 [
     {
         "url": "notas/Piano_F_Sharp_5_Note_DailySounds.mp3",
-        "nome": "y"
+        "nome": "y",
+        "id": "F#5"
     },
     {
         "url": "notas/Piano_F_Sharp_4_Note_DailySounds.mp3",
-        "nome": "u"  
+        "nome": "u",
+        "id": "F#4"
     },
     {
         "url": "notas/Piano_E5_Note_DailySounds.mp3",
-        "nome": "h"
+        "nome": "h",
+        "id": "E5"
     },
     {
         "url": "notas/Piano_E6_Note_DailySounds.mp3",
-        "nome": "l"
+        "nome": "l",
+        "id": "E6"
     },
     {
         "url": "notas/Piano_D5_Note_DailySounds.mp3",
-        "nome": "i"
+        "nome": "i",
+        "id": "D5"
     },
     {
         "url": "notas/Piano_C_Sharp_5_Note_DailySounds.mp3",
-        "nome": "n"
+        "nome": "n",
+        "id": "C#5"
     },
     {
         "url": "notas/Piano_B4_Note_DailySounds.mp3",
-        "nome": "g"
+        "nome": "g",
+        "id": "B4"
     },
     {
         "url": "notas/Piano_A4_Note_DailySounds.mp3",
-        "nome": "f"
+        "nome": "f",
+        "id": "A4"
     },
     {
         "url": "notas/Piano_A5_Note_DailySounds.mp3",
-        "nome": "j"
+        "nome": "j",
+        "id": "A5"
     },
     {
         "url": "notas/Piano_B5_Note_DailySounds.mp3",
-        "nome": "o"
+        "nome": "o",
+        "id": "B5"
     }
 ]
